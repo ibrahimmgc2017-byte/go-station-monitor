@@ -3,17 +3,13 @@ package main
 import "fmt"
 
 func main() {
-	station := "U11"
-	pumps := 3
-	level := 2.8
-
-	fmt.Println("Station:", station)
-	fmt.Println("Pumps:", pumps)
-	fmt.Println("Water level:", level, "m")
+	level := 2.0
 
 	if level >= 2.0 {
-		fmt.Println("Status: HIGH LEVEL")
+		fmt.Println("HIGH LEVEL")
+	} else if level < 0.5 {
+		fmt.Println("LOW LEVEL")
 	} else {
-		fmt.Println("Status: OK")
+		fmt.Println("LEVEL OK")
 	}
 }
